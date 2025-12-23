@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Beyond the Ball - VIP Private Session",
+  "description": "A high-end digital presentation of an exclusive pool championship experience, featuring a gift guide, scenarios, and booking options with an AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
